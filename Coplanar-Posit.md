@@ -23,4 +23,4 @@ Ok, I can see the Augmented but where's the Reallity?
 
 [LuvMotion](https://github.com/yuripourre/luvmotion/) uses [Luvia](https://github.com/yuripourre/luvia/) over [JoGL](http://jogamp.org/jogl/www/) to create a fake scene, it is useful to test new algorithms in a controlled environment free of noises or so.
 
-In the upper-right corner of the image we can see what the fake camera is "seeing".
+In the upper-left corner of the image we can see what the fake camera is "seeing".
