@@ -10,7 +10,7 @@ From [wikipedia](http://en.wikipedia.org/wiki/QuickHull): It uses a [divide and 
 ```
 
 ##### Example:
-For an interactive example You can run the [Quick Hull Example](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/examples/basic/QuickHull.java) in the package [examples.basic](https://github.com/yuripourre/etyllic-motion/tree/master/Etyllic%20Motion/src/examples/basic).
+For an interactive example you can run the [Quick Hull Example](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/examples/basic/QuickHull.java) in the package [examples.basic](https://github.com/yuripourre/etyllic-motion/tree/master/Etyllic%20Motion/src/examples/basic).
 
 You can find more details in [QuickHullApplication](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/examples/basic/application/QuickHullExampleApplication.java)
 
