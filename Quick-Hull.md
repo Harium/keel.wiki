@@ -9,6 +9,11 @@ Using QuickHull modifier:
     List<Point2D> convexHull = quickHullModifier.quickHull(listOfPoints);
 ```
 
-This method return the points that best fit the set of points.
+For an interactive example You can run the [Quick Hull Example](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/examples/basic/QuickHull.java) in the package [examples.basic](https://github.com/yuripourre/etyllic-motion/tree/master/Etyllic%20Motion/src/examples/basic).
 
+You can find more details in [QuickHullApplication](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/examples/basic/application/QuickHullExampleApplication.java)
 
+##### Before/After Quick Hull Modifier:
+
+![Before](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/wiki/quickhull/before.png)
+![After](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/wiki/quickhull/after.png)
