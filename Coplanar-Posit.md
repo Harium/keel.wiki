@@ -1,8 +1,29 @@
 Coplanar is a variation from Posit Algorithm, both was created by [Daniel DeMenthon](http://www.cfar.umd.edu/~daniel/Site_2/Welcome.html).
 
-The difference is Coplanar Posit works only with coplanar points while Posit works better with non-coplanar points.
+The difference between then is Coplanar Posit works only with coplanar points while Posit works better with non-coplanar points.
+
+##### How it works:
+The main idea here is compare some coplanar points coordinates to known object(model) points and statistically find the best rotation/translation to fit the object(model) projection in these points.
+
+So, the first thing is to define the set of points you want to find (etyllic-motion do that to you).
+Later, you have to give to the algorithm, the image points corresponding exactly to the model points (In the same order!)
+
+The result is an object containing the rotation and the translation. To make it easier, etyllic-motion already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
 
 ##### Usage:
+```
+PositCoplanarModifier positModifier = new PositCoplanarModifier(width, height);
+
+RotationAxis rotationAxis = positModifier.coplanarPosit(listOfImagePoints);
+rotationAxis.getAngle();
+rotationAxis.getAxisX();
+rotationAxis.getAxisY();
+rotationAxis.getAxisZ();
+rotationAxis.getTranslation();
+...
+```
+
+By default, this modifier compare the list of image points to a square of 1 unit size. More details in [CoplanarPosit](https://github.com/yuripourre/etyllic-motion/blob/master/Etyllic%20Motion/src/br/com/etyllica/motion/posit/CoplanarPosit.java) class.
 
 ##### Example:
 
