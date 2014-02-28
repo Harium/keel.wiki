@@ -18,3 +18,12 @@ You can find more details in [QuickHullApplication](https://github.com/yuripourr
 
 ![Before](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/wiki/quickhull/before.png)
 ![After](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/wiki/quickhull/after.png)
+
+##### Application
+The Quick Hull method can be used in hand tracking algorithms. It could be the first step to find the hand gesture:
+
+![Hand Tracking Example](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/wiki/quickhull/handtracking.png)
+
+###### Image from: http://anikettatipamula.blogspot.ro/2012/02/hand-gesture-using-opencv.html
+
+
