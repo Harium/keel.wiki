@@ -1,0 +1,35 @@
+#### In Ubuntu (or Debian-Like):
+
+You can follow the v4l4j walkthrough [http://code.google.com/p/v4l4j/wiki/DebianInstall](http://code.google.com/p/v4l4j/wiki/DebianInstall).
+
+#### In Fedora:
+
+##### Install the necessary libraries:
+
+```
+sudo yum -y install ant gcc libjpeg-turbo-devel libv4l-devel
+```
+
+##### Clone the v4l4j SVN repository:
+
+```
+svn co http://v4l4j.googlecode.com/svn/v4l4j/trunk v4l4j
+```
+
+##### Set the JAVA_HOME variable
+
+```
+export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
+```
+
+##### Build the library from source
+
+```
+cd v4l4j/
+
+ant all
+```
+
+###### Hint
+
+If you get the jni.h not found error using V4l4j, check your JAVA_HOME variable.
