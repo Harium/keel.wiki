@@ -15,10 +15,10 @@ The difference is Coplanar Posit works only with coplanar points while Posit wor
 
 The Coplanar Posit method can be used in any case you want to discover the rotation given 4 points but it is mainly used in Augmented Reality applications.
 
-The image below is a screenshot from [Luvia](https://github.com/yuripourre/luvia)
+The image below is a screenshot from [LuvMotion](https://github.com/yuripourre/luvmotion/).
 
 ![Screen Shot 3](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/ss3.png)
 
 Ok, I can see the Augmented but where's the Reallity?
 
-Luvia creates a fake scene using JoGL, its useful to test new algorithms in a controlled environment free of noises or so.
+[LuvMotion](https://github.com/yuripourre/luvmotion/) uses [Luvia](https://github.com/yuripourre/luvia/) over [JoGL](http://jogamp.org/jogl/www/) to create a fake scene, it is useful to test new algorithms in a controlled environment free of noises or so.
