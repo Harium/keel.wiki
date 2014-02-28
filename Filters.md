@@ -1,4 +1,4 @@
-Filter is any algorithm to process images, you can think about photoshop filters (of course, they are filters) but filters can be lot more simple and do just very specific tasks, maybe changing all darker pixels to black or turn all the image blue.
+Filter is any algorithm to process images, you can think about photoshop filters (of course they are filters) but filters can be a lot more simple and do just very specific tasks, maybe changing all darker pixels to black or turn all the image blue.
 
 Why we use filters?
 Images are normally complex pattern of colors, objects, forms and normally have a semantical meanning to humans. Now think about how hard is to teach a computer see what(and how) we see. In the most part of time we just want to work with a fragment of the image but we have to know where it is or maybe more important where it is not.
