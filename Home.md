@@ -1,6 +1,6 @@
 E-Motion is a Java Image Processing / Computer Vision Library built over [Etyllica](https://github.com/yuripourre/etyllica/).
 
-Comparing to other computer vision libraries it is:
+#### Comparison:
 
 - easier to use 
 - higher-level
