@@ -1,6 +1,14 @@
-This example shows how to use the Etyllic Motion API to track objects by color.
+#### Description:
+This example shows how to use E-Motion to track objects by color.
 
-We will use the ColorFilter to track by color.
+#### Requirements:
+- Linux
+- V4L4J ([Installing V4L4J](https://github.com/yuripourre/e-motion/wiki/Installing-V4l4j))
+
+*This example only works in Linux.
+
+#### Example:
+We will use the ColorFilter to track objects by color.
 
 First we create an Application Class as always
 ```
@@ -13,7 +21,7 @@ public class SimpleCam extends Application{
 }
 ```
 
-Now, we will set the objects
+Now, we declare the objects
 ```
     //The Camera object (a wrap to v4l4j)
     private Camera cam;
@@ -31,7 +39,7 @@ Now, we will set the objects
     private Point2D point;
 ```
 
-At load() method we set up our objects (the loadingPhrase says what is happening)
+At load() method we initialize our objects (the loadingPhrase says what is happening)
 ```
     @Override
     public void load() {
@@ -52,7 +60,7 @@ At load() method we set up our objects (the loadingPhrase says what is happening
     }
 ```
 
-In the updateMethod we set the camera image in mirror and flip filter the image
+In the update method we set the camera image in mirror and flip filter the image
 ```
     @Override
     public void update(long now){
@@ -86,7 +94,7 @@ Now we draw the Application
     }
 ```
 
-Oops we almost forgot to set the color we want to track!
+In updateMouse method, we set the color we want to track!
 ```
     @Override
     public GUIEvent updateMouse(PointerEvent event) {
