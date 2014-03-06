@@ -1,14 +1,14 @@
-Coplanar is a variation from Posit Algorithm, both was created by [Daniel DeMenthon](http://www.cfar.umd.edu/~daniel/Site_2/Welcome.html).
+Coplanar Posit is a variation of the Posit Algorithm, both was created by [Daniel DeMenthon](http://www.cfar.umd.edu/~daniel/Site_2/Welcome.html).
 
-The difference between then is Coplanar Posit works only with coplanar points while Posit works better with non-coplanar points.
+The difference between them is Coplanar Posit works only with coplanar points while Posit works better with non-coplanar points.
 
 ##### How it works:
-The main idea here is compare some coplanar points coordinates to known object(model) points and statistically find the best rotation/translation to fit the object(model) projection in these points.
+The main idea is compare some coplanar points coordinates to known object(model) points and statistically find the best rotation/translation to fit the object(model) projection in these points.
 
-So, the first thing is to define the set of points you want to find (etyllic-motion do that to you).
-Later, you have to give to the algorithm, the image points corresponding exactly to the model points (In the same order!)
+The first thing to do is define a set of points you want to find. [E-Motion](https://github.com/yuripourre/e-motion/wiki/) is set to search a square with 1 unit size, but you can define your model.
+After that, you have to provide, the image points corresponding exactly to the model points (In the same order!).
 
-The result is an object containing the rotation and the translation. To make it easier, etyllic-motion already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
+The result is an object containing the rotation and the translation. To make it easier, [E-Motion](https://github.com/yuripourre/e-motion/wiki/) already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
 
 ##### Usage:
 ```
