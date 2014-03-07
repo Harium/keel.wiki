@@ -2,7 +2,7 @@ E-Motion is a Java Image Processing / Computer Vision Library built over [Etylli
 
 #### Features:
 
-- [Filters](https://github.com/yuripourre/e-motion/wiki/Filters)
+- [Filters](wiki/Filters)
 
 - Seach Algorithms:
   - by Color
