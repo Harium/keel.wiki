@@ -22,7 +22,7 @@ It uses v4l4j to capture webcam stream. More details: [Installing V4l4j](https:/
 
 #### New Here?
 
-Check the [Simple Tracking Example](https://github.com/yuripourre/e-motion/wiki/Simple-Tracking-Example)
+Check out the [Examples](https://github.com/yuripourre/e-motion/wiki/Examples)
 
 #### Related Projects:
 - [LuvMotion](https://github.com/yuripourre/luvmotion/)
