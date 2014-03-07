@@ -7,7 +7,7 @@ E-Motion is a Java Image Processing / Computer Vision Library built over [Etylli
 ##### Seach Algorithms:
 - by Color
 - by Skin Color
-- Flood Fill
+- [Flood Fill](https://github.com/yuripourre/e-motion/wiki/Flood-Fill)
 - Corners
 
 ##### Modifier Algorithms:
