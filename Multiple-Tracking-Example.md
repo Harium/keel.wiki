@@ -5,6 +5,9 @@ This example shows how to use E-Motion to track multiple objects by color.
 There are no special requirements.
 
 #### Example:
+
+![Multiple Tracking Example Screenshot](https://raw.github.com/yuripourre/e-motion/master/screenshots/wiki/multiple_tracking/multiple_tracking.png)
+
 First we create an Application Class as always
 ```
 public class MultipleTrackingApplication extends Application{
