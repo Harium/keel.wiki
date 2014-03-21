@@ -10,6 +10,12 @@ E-Motion is a Java Image Processing / Computer Vision Library built over [Etylli
   - [Flood Fill](wiki/Flood-Fill)
   - Corners
 
+- Validation Algorithms:
+  - by Minimum Dimension
+  - by Maximum Dimension
+  - by Number of Points
+  - by Density
+
 - Modifier Algorithms:
   - [Quick Hull](wiki/Quick%20Hull)
   - Jarvis March
