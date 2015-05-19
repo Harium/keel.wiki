@@ -28,7 +28,10 @@ export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
 cd v4l4j/
 
 ant all
+
+sudo ant install
 ```
+The last command is necessary to compile and install libvideo
 
 ###### Hint
 
