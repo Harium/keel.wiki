@@ -7,7 +7,7 @@ You can follow the v4l4j walkthrough [http://code.google.com/p/v4l4j/wiki/Debian
 ##### Install the necessary libraries:
 
 ```
-sudo yum -y install ant gcc libjpeg-turbo-devel libv4l-devel
+sudo yum -y install ant gcc libjpeg-turbo-devel libv4l-devel java*devel
 ```
 
 ##### Clone the v4l4j SVN repository:
