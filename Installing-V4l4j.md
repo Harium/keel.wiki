@@ -33,6 +33,12 @@ sudo ant install
 ```
 The last command is necessary to compile and install libvideo
 
+##### Build only the (.so) library from source
+
+```
+sudo ant jnilib
+```
+
 ###### Hint
 
 If you get the jni.h not found error using V4l4j, check your JAVA_HOME variable.
