@@ -16,10 +16,10 @@ sudo yum -y install ant gcc libjpeg-turbo-devel libv4l-devel java*devel
 svn co http://v4l4j.googlecode.com/svn/v4l4j/trunk v4l4j
 ```
 
-##### Set the JAVA_HOME variable
+##### Set the *JDK_HOME* variable (do not use *JAVA_HOME*)
 
 ```
-export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
+export JDK_HOME=/usr/lib/jvm/java-1.7.0-openjdk
 ```
 
 ##### Build the library from source
@@ -41,4 +41,4 @@ sudo ant jnilib
 
 ###### Hint
 
-If you get the jni.h not found error using V4l4j, check your JAVA_HOME variable.
+If you get the jni.h not found error using V4l4j, check your JDK_HOME variable.
