@@ -19,17 +19,17 @@ svn co http://v4l4j.googlecode.com/svn/v4l4j/trunk v4l4j
 ##### Set the *JDK_HOME* variable (do not use *JAVA_HOME*)
 
 ```
-export JDK_HOME=/usr/lib/jvm/java-1.7.0-openjdk
+export JDK_HOME=/usr/lib/jvm/java
 ```
+
+The java folder usually points to your current java version
 
 ##### Build the library from source
 
 ```
-cd v4l4j/
+cd v4l4j/trunk
 
 ant all
-
-sudo ant install
 ```
 The last command is necessary to compile and install libvideo
 
@@ -42,3 +42,5 @@ sudo ant jnilib
 ###### Hint
 
 If you get the jni.h not found error using V4l4j, check your JDK_HOME variable.
+
+If you need libjpeg8.so.8 file, download it from [https://github.com/maciej-c/libjpeg8x64](https://github.com/maciej-c/libjpeg8x64)
