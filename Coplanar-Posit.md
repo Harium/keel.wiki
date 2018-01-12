@@ -5,7 +5,7 @@ The difference between them is that Coplanar Posit works with coplanar points on
 ##### How it works:
 The main idea is compare some coplanar points coordinates to known object(model) points and statistically find the best rotation/translation to fit the object(model) projection in these points.
 
-The first thing to do is define a set of points you want to find. [E-Motion](https://github.com/yuripourre/e-motion/wiki/) is set to search a square with 1 unit size, but you can define your model.
+The first thing to do is define a set of points you want to find. [Keel](https://github.com/Harium/keel/wiki/) is set to search a square with 1 unit size, but you can define your model.
 After that, you have to provide, the image points corresponding exactly to the model points (In the same order!).
 
 The result is an object containing the rotation and the translation. To make it easier, [E-Motion](https://github.com/yuripourre/e-motion/wiki/) already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
