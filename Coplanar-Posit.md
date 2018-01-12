@@ -1,6 +1,6 @@
 Coplanar Posit is a variation of the Posit Algorithm, both was created by [Daniel DeMenthon](http://www.cfar.umd.edu/~daniel/Site_2/Welcome.html).
 
-The difference between them is Coplanar Posit works only with coplanar points while Posit works better with non-coplanar points.
+The difference between them is that Coplanar Posit works with coplanar points only while Posit works better with non-coplanar points.
 
 ##### How it works:
 The main idea is compare some coplanar points coordinates to known object(model) points and statistically find the best rotation/translation to fit the object(model) projection in these points.
