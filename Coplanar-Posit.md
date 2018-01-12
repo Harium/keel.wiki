@@ -8,7 +8,7 @@ The main idea is compare some coplanar points coordinates to known object(model)
 The first thing to do is define a set of points you want to find. [Keel](https://github.com/Harium/keel/wiki/) is set to search a square with 1 unit size, but you can define your model.
 After that, you have to provide, the image points corresponding exactly to the model points (In the same order!).
 
-The result is an object containing the rotation and the translation. To make it easier, [E-Motion](https://github.com/yuripourre/e-motion/wiki/) already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
+The result is an object containing the rotation and the translation. To make it easier, [Keel](https://github.com/Harium/keel/wiki/) already converts the rotation matrix to a normalized vector (useful to draw in OpenGL).
 
 ##### Usage:
 ```
@@ -40,8 +40,6 @@ The image below is a screenshot from [LuvMotion](https://github.com/yuripourre/l
 
 ![Screen Shot 3](https://raw.github.com/yuripourre/etyllic-motion/master/screenshots/ss3.png)
 
-Ok, I can see the Augmented but where's the Reallity?
-
-[LuvMotion](https://github.com/yuripourre/luvmotion/) uses [Luvia](https://github.com/yuripourre/luvia/) over [JoGL](http://jogamp.org/jogl/www/) to create a fake scene, it is useful to test new algorithms in a controlled environment free of noises or so.
+[LuvMotion](https://github.com/yuripourre/luvmotion/) uses [Luvia](https://github.com/yuripourre/luvia/) over [JoGL](http://jogamp.org/jogl/www/) to create a fake scene, it is useful to test new algorithms in a controlled environment (noise-free).
 
 In the upper-left corner of the image we can see what the fake camera is "seeing".
