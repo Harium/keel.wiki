@@ -1,5 +1,5 @@
 #### Description:
-This example shows how to use E-Motion to track objects by color.
+This example shows how to use keel to track objects by color.
 
 #### Requirements:
 - Linux
