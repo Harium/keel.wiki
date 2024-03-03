@@ -1,4 +1,4 @@
-E-Motion is a Java Image Processing / Computer Vision Library built over [Etyllica](https://github.com/yuripourre/etyllica/).
+Keel is a Java Image Processing / Computer Vision Library built over [Etyl](https://github.com/harium/etyl/).
 
 #### Features:
 
